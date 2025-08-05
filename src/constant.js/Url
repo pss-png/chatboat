@@ -1,0 +1,4 @@
+const url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent";
+
+const API_KEY = "AIzaSyBDACtlMc1CFS8q14GBq1MvVjMEnOK-NUA";
+export { url, API_KEY };
